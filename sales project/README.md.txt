@@ -42,7 +42,6 @@ sales-business-analysis/
 ├── data/                  # Raw CSV file
 ├── notebooks/
 │   └── sales_analysis.ipynb
-├── outputs/               # Charts and visualizations
 └── README.md
 ```
 
@@ -54,3 +53,4 @@ sales-business-analysis/
 
 ## 🔗 Connect
 [LinkedIn](https://linkedin.com/in/mohammad-kaif-4b45b6290)
+
